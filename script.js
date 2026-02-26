@@ -192,7 +192,6 @@ function render() {
                     <button class="btn-delete absolute top-4 right-4 text-slate-300 hover:text-rose-500 transition-colors">
 
                         <img src="./img/delete.png" alt="" class="h-8 mt-2 mx-2.5 border-blue-200 rounded-[90%] p-1  hover:text-rose-500 hover:border-red-500 ">
-
                     </button>
 
                 <h3 class="font-bold text-lg text-slate-800">${job.company}</h3>
@@ -290,4 +289,5 @@ jobsContainer.addEventListener('click', (event) => {
 });
 
 render();
+
 
