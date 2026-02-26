@@ -1,0 +1,51 @@
+1. What is the difference between getElementById, getElementsByClassName, and querySelector / querySelectorAll?
+
+Ans =
+(a) getElementById একটি নির্দিষ্ট id দিয়ে একটিমাত্র element নির্বাচন করে।
+
+
+(b)getElementsByClassName এটি নির্দিষ্ট class
+ নামের সব element নির্বাচন করে ।
+
+(c)querySelector এটি CSS selector ব্যবহার করে প্রথম মিল পাওয়া element রিটার্ন করে।
+
+(d)querySelectorAll এটি CSS selector ব্যবহার করে সব মিল পাওয়া element রিটার্ন করে।
+
+
+2. How do you create and insert a new element into the DOM?
+
+Ans =
+
+নতুন element তৈরি করতে document.createElement() ব্যবহার করা হয়।
+DOM-এ ঢোকাতে appendChild() বা append() ব্যবহার করা হয়।
+
+
+3. What is Event Bubbling? And how does it work?
+
+Ans =
+
+Event Bubbling হলো এমন একটি প্রক্রিয়া যেখানে কোনো element-এ event ঘটলে সেটা নিচ থেকে উপরের parent element পর্যন্ত যায়।
+
+
+4. What is Event Delegation in JavaScript? Why is it useful?
+
+Ans =
+
+Event Delegation হলো parent element-এ event listener বসিয়ে child element-এর event handle করা।
+
+
+
+5. What is the difference between preventDefault() and stopPropagation() methods?
+
+
+Ans =
+
+(a) preventDefault() হলো কোনো element-এর default কাজ বন্ধ করে।
+
+(b) stopPropagation() এটি Event Bubbling বন্ধ করে এবং parent element-এ event যেতে দেয় না।
+
+
+
+
+
+

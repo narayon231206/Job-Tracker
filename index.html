@@ -1,0 +1,147 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <title>Job-Tracker</title>
+</head>
+
+
+
+<body class="text-slate-800 p-4 md:p-8 max-w-5xl mx-auto">
+
+
+
+    <h1 class="text-2xl font-bold mb-6 text-slate-900">
+        Job Application Tracker
+    </h1>
+
+
+<!-- Job Application total -->
+
+
+
+            <!--
+            using id =
+                id="number-counting-jobs-total"
+                 -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-200">
+            <p class="text-sm font-medium text-slate-500 mb-1">
+                Total
+            </p>
+            <p id="number-counting-jobs-total" class="text-3xl font-bold text-blue-600">
+                8
+            </p>
+        </div>
+
+
+
+
+            <!--
+        using id =
+            id="total-joba-interview-number"
+             -->
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-200">
+            <p class="text-sm font-medium text-slate-500 mb-1">
+                Interview
+            </p>
+            <p id="total-joba-interview-number" class="text-3xl font-bold text-emerald-500">
+                0
+            </p>
+
+
+
+            <!-- <div class="h-[2px] bg-slate-200 "></div> -->
+            <!-- <hr class="border-none h-[2px] bg-slate-200 w-40 mx-auto "> -->
+
+
+
+
+            <!--
+            using is =
+            id="total-joba-rejected-number"
+             -->
+
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-200">
+            <p class="text-sm font-medium text-slate-500 mb-1">
+                Rejected
+            </p>
+            <p id="total-joba-rejected-number" class="text-3xl font-bold text-rose-500">
+                0
+            </p>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- Available Jobs and jobs counting -->
+                <!--
+                   using id =
+                    id="job-count-number"
+                     -->
+    <div class="flex justify-between items-end mb-4 border-b border-slate-200 pb-2">
+        <h2 class="text-xl font-bold text-slate-900">
+            Available Jobs
+        </h2>
+        <p class="text-sm font-medium text-slate-500"><span id="job-count-number">
+                8
+            </span>
+            jobs
+        </p>
+    </div>
+
+
+
+    <!-- all buttons and button styles -->
+    <!-- using Data -->
+    <!--
+
+     id="tabs-container"
+
+     use div a kora hoisa -->
+
+    <!-- buttons data-tabe / class
+
+     1st button = data-tab="all" / tab-btn
+     2nd button = data-tab="interview" / tab-btn
+     3td button = data-tab="rejected" / tab-btn -->
+
+
+    <div class="flex space-x-2 mb-6" id="tabs-container">
+        <button data-tab="all"
+            class="tab-btn tab-active px-4 py-1.5 text-sm font-medium rounded border transition-colors">
+            All
+        </button>
+        <button data-tab="interview"
+            class="tab-btn tab-inactive px-4 py-1.5 text-sm font-medium rounded border transition-colors">
+            Interview
+        </button>
+        <button data-tab="rejected"
+            class="tab-btn tab-inactive px-4 py-1.5 text-sm font-medium rounded border transition-colors">
+            Rejected
+        </button>
+    </div>
+
+    <div id="jobs-container" class="space-y-4">
+    </div>
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
